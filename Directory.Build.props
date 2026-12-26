@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <Company>Mohamed Ibrahim</Company>
+    <Authors>Mohamed Ibrahim</Authors>
+    <Product>Payment Gateway Service</Product>
+    <Copyright>Copyright (c) 2026 Mohamed Ibrahim</Copyright>
+  </PropertyGroup>
+</Project>
