@@ -1,6 +1,6 @@
 # Payment Gateway Service
 
-[![CI](https://github.com/mohamed10ebrahem7/payment-gateway-service/actions/workflows/ci.yml/badge.svg)](https://github.com/mohamed10ebrahem7/payment-gateway-service/actions/workflows/ci.yml)
+[![CI](https://github.com/mohamedibrahimeid1/payment-gateway-service/actions/workflows/ci.yml/badge.svg)](https://github.com/mohamedibrahimeid1/payment-gateway-service/actions/workflows/ci.yml)
 [![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![C#](https://img.shields.io/badge/C%23-12-239120?logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
